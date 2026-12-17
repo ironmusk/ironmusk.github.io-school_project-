@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экспресс Подготовка — контрольные без стресса за 1,5 часа</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="nav__logo">Экспресс<span>Подготовка</span></a>
+                <ul class="nav__links">
+                    <li><a href="#how">Как это работает</a></li>
+                    <li><a href="#pricing">Тарифы</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <a href="#pricing" class="btn btn--small btn--white">Попробовать бесплатно</a>
+                <button class="nav__toggle" id="navToggle" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero__bg-shapes">
+            <div class="hero__shape hero__shape--1"></div>
+            <div class="hero__shape hero__shape--2"></div>
+            <div class="hero__shape hero__shape--3"></div>
+        </div>
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__badge">
+                    <span class="hero__badge-dot"></span>
+                    Для школьников-спортсменов
+                </div>
+                <h1 class="hero__title">
+                    Контрольная завтра,<br>а ты на <span class="hero__highlight">сборах</span>?
+                </h1>
+                <p class="hero__subtitle">
+                    Подготовим к любой контрольной за <strong>1,5–3 часа</strong> — даже после тяжёлой тренировки.
+                    Сжатые конспекты, видеоуроки и типовые задачи. Без воды. Только то, что будет на экзамене.
+                </p>
+                <div class="hero__cta">
+                    <a href="#pricing" class="btn btn--primary btn--lg">
+                        Начать бесплатно
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="#how" class="btn btn--ghost btn--lg">
+                        Как это работает
+                    </a>
+                </div>
+                <div class="hero__trust">
+                    <div class="hero__trust-item">
+                        <span class="hero__trust-number">499 ₽</span>
+                        <span class="hero__trust-label">средний чек</span>
+                    </div>
+                    <div class="hero__trust-item">
+                        <span class="hero__trust-number">1,5 ч</span>
+                        <span class="hero__trust-label">на подготовку</span>
+                    </div>
+                    <div class="hero__trust-item">
+                        <span class="hero__trust-number">8–11 кл.</span>
+                        <span class="hero__trust-label">для кого</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__visual">
+                <div class="hero__phone">
+                    <div class="hero__phone-screen">
+                        <div class="phone-header">
+                            <span class="phone-dot"></span>
+                            <span>Математика · Контрольная</span>
+                        </div>
+                        <div class="phone-content">
+                            <div class="phone-card">
+                                <div class="phone-card__icon">📐</div>
+                                <div class="phone-card__text">
+                                    <strong>Квадратные уравнения</strong>
+                                    <span>5 мин чтения · 3 задачи</span>
+                                </div>
+                            </div>
+                            <div class="phone-card">
+                                <div class="phone-card__icon">🎥</div>
+                                <div class="phone-card__text">
+                                    <strong>Видео: формулы дискриминанта</strong>
+                                    <span>7 мин</span>
+                                </div>
+                            </div>
+                            <div class="phone-card">
+                                <div class="phone-card__icon">✅</div>
+                                <div class="phone-card__text">
+                                    <strong>Чек-лист самопроверки</strong>
+                                    <span>1 мин</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__float-card hero__float-card--1">
+                    <span class="float-card__emoji">🏅</span>
+                    <span class="float-card__text">Спортсмен 3 разряда</span>
+                </div>
+                <div class="hero__float-card hero__float-card--2">
+                    <span class="float-card__emoji">⭐</span>
+                    <span class="float-card__text">Оценка 4+</span>
+                </div>
+                <div class="hero__float-card hero__float-card--3">
+                    <span class="float-card__emoji">⏱️</span>
+                    <span class="float-card__text">1,5 часа</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="problem">
+        <div class="container">
+            <h2 class="section__title">Знакомо?</h2>
+            <div class="problem__grid">
+                <div class="problem__card">
+                    <div class="problem__icon">😰</div>
+                    <h3>Тренировка до поздна</h3>
+                    <p>Приехал домой в 9 вечера, а завтра контрольная по алгебре. Учиться просто нет сил и времени.</p>
+                </div>
+                <div class="problem__card">
+                    <div class="problem__icon">✈️</div>
+                    <h3>Сборы и соревнования</h3>
+                    <p>Пропустил неделю занятий из-за соревнований. Всё, что пропустил — нужно быстро догнать.</p>
+                </div>
+                <div class="problem__card">
+                    <div class="problem__icon">😤</div>
+                    <h3>Конфликт с родителями</h3>
+                    <p>Родители не понимают, почему между спортом и школой нет баланса. Хочется всем успевать.</p>
+                </div>
+                <div class="problem__card">
+                    <div class="problem__icon">📚</div>
+                    <h3>Репетитор — дорого и долго</h3>
+                    <p>Час с репетитором — от 1500 ₽. А ещё нужно договориться о времени и доехать.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution -->
+    <section class="solution">
+        <div class="container">
+            <div class="solution__header">
+                <span class="solution__badge">Решение</span>
+                <h2 class="section__title">Экспресс Подготовка — когда времени нет, а нужно</h2>
+                <p class="solution__subtitle">
+                    Мы создали сервис, который понимает твою жизнь. Сжатые материалы, адаптированные под график спортсменов. Готовься в транспорте, после тренировки, перед сном — где угодно и когда удобно.
+                </p>
+            </div>
+            <div class="solution__features">
+                <div class="feature-card">
+                    <div class="feature-card__icon">⚡</div>
+                    <h3>1,5–3 часа на всю подготовку</h3>
+                    <p>Никакой воды. Только то, что реально будет на контрольной. Сжатые конспекты и типовые задачи.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">📱</div>
+                    <h3>Учитывайся с телефона</h3>
+                    <p>Оптимизировано под смартфон. Читай конспекты и смотри видео в транспорте или после тренировки.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">🎥</div>
+                    <h3>Видеоуроки по 5–10 минут</h3>
+                    <p>Короткие видео, которые объясняют суть за несколько минут. Не нужно сидеть над учебником часами.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">✅</div>
+                    <h3>Чек-листы самопроверки</h3>
+                    <p>Проверь себя за 5 минут перед контрольной. Знай точно, что ты готов.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">🎯</div>
+                    <h3>Только типовые задачи</h3>
+                    <p>Никаких олимпиадных штук. Только то, что реально встречается на школьных контрольных.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">💰</div>
+                    <h3>От 499 ₽/мес</h3>
+                    <p>Дешевле одного занятия с репетитором. Бесплатный базовый доступ для пробы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="how-it-works" id="how">
+        <div class="container">
+            <h2 class="section__title">Как это работает</h2>
+            <p class="section__subtitle">Три шага до хорошей оценки — даже если ты на сборах</p>
+            <div class="steps">
+                <div class="step">
+                    <div class="step__number">1</div>
+                    <div class="step__content">
+                        <h3>Выбери предмет и тему</h3>
+                        <p>Открой приложение, выбери предмет и тему ближайшей контрольной. У нас есть математика, физика, русский, химия и другие.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step__number">2</div>
+                    <div class="step__content">
+                        <h3>Пройди экспресс-курс</h3>
+                        <p>Посмотри видеоурок (5–10 мин), прочитай сжатый конспект, реши типовые задачи. Всё структурировано и без воды.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step__number">3</div>
+                    <div class="step__content">
+                        <h3>Проверь себя и иди на контрольную</h3>
+                        <p>Пройди чек-лист самопроверки. Если всё понятно — иди и получай свою оценку. Уверенно и спокойно.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats__grid">
+                <div class="stat-card">
+                    <span class="stat-card__number">700 000+</span>
+                    <span class="stat-card__label">спортсменов-школьников в России</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-card__number">1,5 ч</span>
+                    <span class="stat-card__label">среднее время подготовки</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-card__number">499 ₽</span>
+                    <span class="stat-card__label">подписка на месяц</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-card__number">8–11 кл.</span>
+                    <span class="stat-card__label">целевая аудитория</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section__title">Тарифы</h2>
+            <p class="section__subtitle">Начни бесплатно, перейди на полный доступ когда будешь готов</p>
+            <div class="pricing__grid">
+                <div class="pricing-card">
+                    <div class="pricing-card__header">
+                        <h3>Базовый</h3>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__amount">0 ₽</span>
+                            <span class="pricing-card__period">навсегда</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature">✓ Базовые конспекты</li>
+                        <li class="pricing-card__feature">✓ Ограниченный доступ к задачам</li>
+                        <li class="pricing-card__feature">✓ Реклама в приложении</li>
+                        <li class="pricing-card__feature">✓ 1 предмет на выбор</li>
+                    </ul>
+                    <a href="#" class="btn btn--outline btn--full">Начать бесплатно</a>
+                </div>
+                <div class="pricing-card pricing-card--popular">
+                    <div class="pricing-card__popular">Популярный</div>
+                    <div class="pricing-card__header">
+                        <h3>Стандарт</h3>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__amount">499 ₽</span>
+                            <span class="pricing-card__period">/ мес</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature">✓ Все конспекты и видеоуроки</li>
+                        <li class="pricing-card__feature">✓ Полный банк задач</li>
+                        <li class="pricing-card__feature">✓ Чек-листы самопроверки</li>
+                        <li class="pricing-card__feature">✓ Без рекламы</li>
+                        <li class="pricing-card__feature">✓ Все предметы</li>
+                        <li class="pricing-card__feature">✓ Поддержка в чате</li>
+                    </ul>
+                    <a href="#" class="btn btn--primary btn--full">Выбрать Стандарт</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-card__header">
+                        <h3>Премиум</h3>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__amount">999 ₽</span>
+                            <span class="pricing-card__period">/ мес</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature">✓ Всё из Стандарта</li>
+                        <li class="pricing-card__feature">✓ Углублённые материалы</li>
+                        <li class="pricing-card__feature">✓ Расширенный задачник</li>
+                        <li class="pricing-card__feature">✓ Приоритетная поддержка</li>
+                        <li class="pricing-card__feature">✓ Заморозка абонемента</li>
+                        <li class="pricing-card__feature">✓ Персональные рекомендации</li>
+                    </ul>
+                    <a href="#" class="btn btn--outline btn--full">Выбрать Премиум</a>
+                </div>
+            </div>
+            <p class="pricing__note">💡 Курс создаётся один раз, а продаётся многим — поэтому наши цены ниже, чем у репетиторов и онлайн-школ</p>
+        </div>
+    </section>
+
+    <!-- Comparison -->
+    <section class="comparison">
+        <div class="container">
+            <h2 class="section__title">Почему мы лучше</h2>
+            <div class="comparison__table-wrapper">
+                <table class="comparison__table">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Экспресс Подготовка</th>
+                            <th>Репетитор</th>
+                            <th>Онлайн-школы</th>
+                            <th>Решу ЕГЭ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Время подготовки</strong></td>
+                            <td class="comparison__yes">1,5–3 часа</td>
+                            <td>2–4 часа</td>
+                            <td>Длительные курсы</td>
+                            <td>Много чтения</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ориентация на спортсменов</strong></td>
+                            <td class="comparison__yes">✓ Да</td>
+                            <td>✗ Нет</td>
+                            <td>✗ Нет</td>
+                            <td>✗ Нет</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Формат на телефоне</strong></td>
+                            <td class="comparison__yes">✓ Оптимизировано</td>
+                            <td>✗ Нет</td>
+                            <td>△ Ограниченно</td>
+                            <td>△ Веб-сайт</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Цена</strong></td>
+                            <td class="comparison__yes">от 499 ₽/мес</td>
+                            <td>от 1500 ₽/час</td>
+                            <td>от 3000 ₽/мес</td>
+                            <td>Бесплатно</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Сжатые конспекты</strong></td>
+                            <td class="comparison__yes">✓ Да</td>
+                            <td>△ Зависит</td>
+                            <td>✗ Нет</td>
+                            <td>✗ Нет</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Чек-листы</strong></td>
+                            <td class="comparison__yes">✓ Да</td>
+                            <td>✗ Нет</td>
+                            <td>✗ Нет</td>
+                            <td>✗ Нет</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <h2 class="section__title">Что говорят пользователи</h2>
+            <div class="reviews__grid">
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">«Был на сборах по лёгкой атлетике, пропустил 3 дня. Думал, провалю контрольную по физике. За 2 часа посмотрел видео и решил задачи — получил четвёрку!»</p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar">А</div>
+                        <div>
+                            <strong>Артём К.</strong>
+                            <span>Лёгкая атлетика, 10 класс</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">«Наконец-то сервис, который понимает, что у нас, спортсменов, нет времени на долгие уроки. Всё по делу и быстро.»</p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar">М</div>
+                        <div>
+                            <strong>Михаил Д.</strong>
+                            <span>Плавание, 11 класс</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">«Как мама спортсмена — я рада, что появился сервис, который помогает держать баланс. Сын больше не ругается за оценки, а я спокойна.»</p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar">Е</div>
+                        <div>
+                            <strong>Елена В.</strong>
+                            <span>Мама спортсмена</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section__title">Частые вопросы</h2>
+            <div class="faq__list">
+                <div class="faq-item">
+                    <button class="faq-item__question" onclick="toggleFaq(this)">
+                        <span>Для каких классов есть материалы?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Сейчас мы работаем с 8–11 классами. Это самый востребованный сегмент, когда контрольные становятся чаще, а нагрузка растёт. Мы постоянно добавляем новые предметы и темы.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" onclick="toggleFaq(this)">
+                        <span>Сколько времени реально нужно на подготовку?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>В среднем 1,5–3 часа в зависимости от сложности темы. Наши материалы сжаты и структурированы так, чтобы ты получил максимум за минимум времени. Никакой воды — только то, что будет на контрольной.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" onclick="toggleFaq(this)">
+                        <span>Можно ли пользоваться во время сборов и соревнований?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Да, это одна из наших главных фишек! Материалы оптимизированы для телефона — учишься в транспорте, в отеле, перед сном. Интернет нужен только для загрузки, дальше всё работает офлайн.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" onclick="toggleFaq(this)">
+                        <span>Это точно поможет получить хорошую оценку?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Мы работаем только с типовыми задачами, которые реально встречаются на контрольных. Плюс чек-листы самопроверки, чтобы ты был уверен в своих знаниях. Но помни: результат зависит и от твоей подготовки.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" onclick="toggleFaq(this)">
+                        <span>Можно ли заморозить абонемент?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Да, на тарифе Премиум доступна заморозка абонемента. Пик активности — перед контрольными, а в каникулы ты на сборах. Заморозим подписку, когда тебя не будет рядом.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" onclick="toggleFaq(this)">
+                        <span>Почему так дёшево по сравнению с репетитором?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Мы создаём материал один раз, а пользуются им тысячи. Это экономия на масштабе. Плюс мы не тратим деньги на аренду кабинетов и зарплаты штатным учителям. Наше производство — цифровое.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta__content">
+                <h2>Готов к контрольной?<br>Начни <span class="cta__highlight">бесплатно</span></h2>
+                <p>Первые материалы — бесплатно. Попробуй и реши, подходит ли тебе формат. Без обязательств, без привязки карты.</p>
+                <div class="cta__actions">
+                    <a href="#" class="btn btn--white btn--lg">
+                        Попробовать бесплатно
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </div>
+                <p class="cta__note">Бесплатный базовый доступ · Без привязки карты · Мгновенный старт</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">Экспресс<span>Подготовка</span></a>
+                    <p>Сервис для школьников-спортсменов. Быстрая подготовка к контрольным — без потери качества обучения.</p>
+                </div>
+                <div class="footer__links">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#how">Как это работает</a></li>
+                        <li><a href="#pricing">Тарифы</a></li>
+                        <li><a href="#reviews">Отзывы</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Предметы</h4>
+                    <ul>
+                        <li><a href="#">Математика</a></li>
+                        <li><a href="#">Физика</a></li>
+                        <li><a href="#">Русский язык</a></li>
+                        <li><a href="#">Химия</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li><a href="#">support@expressprep.ru</a></li>
+                        <li><a href="#">Telegram</a></li>
+                        <li><a href="#">ВКонтакте</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Экспресс Подготовка. Авторы: Мандич Валерий, Богданов Артём</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
